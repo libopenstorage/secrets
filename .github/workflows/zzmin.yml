@@ -1,7 +1,7 @@
 name: zzmin
-on: push
+on: [push, workflow_dispatch]
 jobs:
   t:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     steps:
-      - run: echo HELLO_ZZ
+      - run: echo HELLO_ZZ2
